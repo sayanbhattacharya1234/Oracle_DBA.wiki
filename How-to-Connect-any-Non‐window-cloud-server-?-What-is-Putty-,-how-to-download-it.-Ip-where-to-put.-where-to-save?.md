@@ -20,11 +20,14 @@
 ## 2. then download it
 ## 3. Putty software interface
 <img width="587" height="529" alt="image" src="https://github.com/user-attachments/assets/daa1a357-03df-45de-8094-c108cd42156d" />
-## 4.put the public IP here and named it save it then Open it
+
+## 4. Put the public IP here and named it save it then Open it
 <img width="591" height="500" alt="image" src="https://github.com/user-attachments/assets/296e682b-5dcd-4b1c-8941-7b22fcb51c4d" />
-## 4. after that a security Alert pop will be there accept it.
+
+## 5. after that a security Alert pop will be there accept it.
 <img width="402" height="300" alt="image" src="https://github.com/user-attachments/assets/22541b66-45e3-4d50-8799-ca78253cdeef" />
-## 5.Putty Window page is like this
+
+## 5. Putty Window page is like this
 <img width="1919" height="787" alt="image" src="https://github.com/user-attachments/assets/375720bf-c801-448b-8e68-36e373047137" />
 
  
