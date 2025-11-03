@@ -21,7 +21,7 @@
 ## 3. Putty software interface
 <img width="587" height="529" alt="image" src="https://github.com/user-attachments/assets/daa1a357-03df-45de-8094-c108cd42156d" />
 
-## 4. Put the public IP here and named it save it then Open it
+## 4. Put the public IP in "Host Name ( Ip Adress)" section and named it, save it then Open it
 <img width="591" height="500" alt="image" src="https://github.com/user-attachments/assets/296e682b-5dcd-4b1c-8941-7b22fcb51c4d" />
 
 ## 5. after that a security Alert pop will be there accept it.
