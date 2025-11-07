@@ -29,3 +29,18 @@
 ## 10. Create a nested directory structure home directory/projects/java/src in a single command. 
 <img width="894" height="512" alt="image" src="https://github.com/user-attachments/assets/0d8757e9-326c-4140-b636-d6d144cedf71" />
 
+## 11. Create three empty files: log1.txt, log2.txt, and log3.txt in the current directory.
+<img width="805" height="596" alt="image" src="https://github.com/user-attachments/assets/01871ef0-baaf-41b2-8999-3f12af201a3b" />
+
+## 12. Update the modification timestamp of log1.txt without changing its contents.
+<img width="876" height="606" alt="image" src="https://github.com/user-attachments/assets/f5d9ab52-31ba-4b55-a21c-0b706971c7ae" />
+
+## 13. Display the content of the file /etc/oratab on the terminal.
+<img width="1052" height="651" alt="image" src="https://github.com/user-attachments/assets/ebd91d22-b85f-4e7f-a1e3-d1eab4494236" />
+
+## 14. Combine the content of part1.txt and part2.txt into a new file named final.txt.
+<img width="883" height="432" alt="image" src="https://github.com/user-attachments/assets/95624bbf-d867-4017-9bea-17e5d2226541" />
+
+
+
+
