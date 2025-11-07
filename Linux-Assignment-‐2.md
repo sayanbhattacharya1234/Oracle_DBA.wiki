@@ -41,6 +41,29 @@
 ## 14. Combine the content of part1.txt and part2.txt into a new file named final.txt.
 <img width="883" height="432" alt="image" src="https://github.com/user-attachments/assets/95624bbf-d867-4017-9bea-17e5d2226541" />
 
+## 15. Count the number of lines, words, and characters in a file named /var/log
+<img width="522" height="70" alt="image" src="https://github.com/user-attachments/assets/0cadabc0-bcf6-4a03-89c4-3df16e17f252" />
+ 
+## 16. Display only the number of lines in /etc/services.
+<img width="626" height="98" alt="image" src="https://github.com/user-attachments/assets/c784f980-5dfe-44af-b588-76c2acc71da2" />
+
+## 17. Find all lines containing the word “error” inside /var/log.
+no idea
+
+## 18. Search recursively for the keyword “error” inside /var/log.
+<img width="1919" height="647" alt="image" src="https://github.com/user-attachments/assets/bd6246ee-242c-4ac9-afb4-bf9e6c9b29e0" />
+<img width="1911" height="830" alt="image" src="https://github.com/user-attachments/assets/0f773f33-288b-442c-bbd2-643aea4c2a7c" />
+
+## 19. Count how many times the word “failed” appears in auth.log.
+no idea
+## 20. Copy a file named part1.txt from home location to /backup /.
+<img width="697" height="160" alt="image" src="https://github.com/user-attachments/assets/c6414a6a-ea6b-4116-9437-0ece3d00c4e1" />
+
+## 21. Copy an entire directory /scripts (including its contents) to /backup/scripts/.
+
+
+
+
 
 
 
