@@ -60,7 +60,19 @@ no idea
 <img width="697" height="160" alt="image" src="https://github.com/user-attachments/assets/c6414a6a-ea6b-4116-9437-0ece3d00c4e1" />
 
 ## 21. Copy an entire directory /scripts (including its contents) to /backup/scripts/.
+<img width="978" height="953" alt="image" src="https://github.com/user-attachments/assets/1c757c17-70a8-4bc9-961a-13d986a8aff4" />
 
+## 22. Rename the file part1.txt to data_old.txt.
+<img width="886" height="942" alt="image" src="https://github.com/user-attachments/assets/f190934a-67cd-4b56-86a0-b26255f9177c" />
+
+## 23.  Move all .txt files from home directory tohome directory/backup.
+<img width="885" height="828" alt="image" src="https://github.com/user-attachments/assets/41dadc93-4ae7-46fb-bbec-2d0c7667ff48" />
+
+## 24. Display the full calendar for the year 2026.
+<img width="1021" height="879" alt="image" src="https://github.com/user-attachments/assets/30c77fa2-a948-4215-9a97-7ea0082f3571" />
+
+## 25. Show the calendar for the current month along with the previous and next month.
+<img width="1001" height="260" alt="image" src="https://github.com/user-attachments/assets/fcc139b2-9644-48d9-9fd1-88489c8d8110" />
 
 
 
