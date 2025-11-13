@@ -17,3 +17,17 @@ no idea
 
 ## 7. Display only your own processes using ps.
 <img width="505" height="148" alt="image" src="https://github.com/user-attachments/assets/a11f7b12-0ca2-41c5-819e-6bcb5300225a" />
+
+## 8. View the file /etc/passwd one page at a time using more.
+<img width="1260" height="494" alt="image" src="https://github.com/user-attachments/assets/9fcda1e7-c2b5-4a9c-b04d-de3ef4ca7a1e" />
+
+## 9. WUse ifconfig to check your system’s IP address and network interfaces.
+<img width="820" height="831" alt="image" src="https://github.com/user-attachments/assets/6be05fdb-4942-406c-af6d-637e6a937051" />
+
+
+## 10. Create a new file called test.sh and give it execute permission to owner
+<img width="619" height="478" alt="image" src="https://github.com/user-attachments/assets/a1144e99-5a94-4acf-b407-224115af4113" />
+
+## 11. Remove read permission for group user and public on the file test.sh
+<img width="609" height="464" alt="image" src="https://github.com/user-attachments/assets/09ae95e9-c5ce-46af-81da-fcae3cdfdb80" />
+
