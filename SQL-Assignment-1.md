@@ -14,7 +14,7 @@
 <img width="924" height="328" alt="image" src="https://github.com/user-attachments/assets/dcac4af7-4682-4fcc-a584-6247e1ef1bd2" />
 
 ## 5.Find employees who work in department 90.
-<img width="1568" height="248" alt="image" src="https://github.com/user-attachments/assets/546072b0-d10f-4b09-b706-f4c51f3e1f3e" />
+<img width="1916" height="941" alt="image" src="https://github.com/user-attachments/assets/b628bcce-88bd-4b89-a7f5-c6f5d13c283f" />
 
 ## 6.Display employees whose job_id is 'MAN'.
 <img width="1526" height="278" alt="image" src="https://github.com/user-attachments/assets/e065a897-f682-4d28-a1bb-24fb70631b06" />
@@ -31,6 +31,36 @@
 
 ## 10. Retrieve employee names and salaries, PF 10% of salary, HRA 12% of Salary and Total Salary = Salary +HRA-PF.
 <img width="1803" height="910" alt="image" src="https://github.com/user-attachments/assets/2652dfdb-2e21-4bae-b11d-7b0e617142a4" />
+
+## 11.Select the employees whose last name start with ‘L’.
+<img width="1743" height="246" alt="image" src="https://github.com/user-attachments/assets/4b866dd7-c335-4c0b-ae57-01890a7b36ad" />
+
+## 12.Select job IDs from employees table.
+<img width="763" height="974" alt="image" src="https://github.com/user-attachments/assets/4a581f67-911f-4dfe-a575-00c4daac9025" />
+
+## 13.Find the employees in department 50.
+<img width="1585" height="904" alt="image" src="https://github.com/user-attachments/assets/fc9eccfa-2c81-4ced-b49c-a3315b1245b3" />
+
+## 14.List employees with first names starting with 'A'.
+<img width="1742" height="466" alt="image" src="https://github.com/user-attachments/assets/0e35d1a8-79ac-4b5a-904e-4b8c1536b6e2" />
+
+## 15.Find employees whose names contain the letter 'e'.
+<img width="1708" height="556" alt="image" src="https://github.com/user-attachments/assets/da1065f5-0ff9-4c76-bf4b-7eb41a26356d" />
+
+## 16. Display employees having First Name start with ‘P’ and working in department 80.
+<img width="1820" height="278" alt="image" src="https://github.com/user-attachments/assets/a4fd9f56-57cc-445d-aede-0a356277d40f" />
+
+## 17.Show the full name (first + last name) of each employee.
+<img width="1483" height="600" alt="image" src="https://github.com/user-attachments/assets/8cfeaabd-784d-4ec9-8fa5-21784b414e76" />
+
+## 18.List employees where the salary is between 3000 and 6000.
+<img width="1795" height="974" alt="image" src="https://github.com/user-attachments/assets/120989c8-a60d-4dee-9ca0-939ec61c7d08" />
+
+## 19. Show the employee’s first name who receive a commission.
+<img width="1762" height="848" alt="image" src="https://github.com/user-attachments/assets/cfea9e05-9906-4a05-902f-7d72c555f567" />
+
+## 20. List employees who don’t receive a commission.
+<img width="1716" height="968" alt="image" src="https://github.com/user-attachments/assets/c371ea3e-9f6e-4220-aa5f-36f3b6fd54ed" />
 
 
 
