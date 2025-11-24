@@ -20,12 +20,18 @@
 <img width="1526" height="278" alt="image" src="https://github.com/user-attachments/assets/e065a897-f682-4d28-a1bb-24fb70631b06" />
 
 ## 7. List employees without department .
-<img width="1338" height="840" alt="image" src="https://github.com/user-attachments/assets/12c7e721-2f88-497c-8f0a-9c1141cbea18" />
+<img width="1555" height="175" alt="image" src="https://github.com/user-attachments/assets/631b5eae-3b53-4e77-8a1b-f30235806184" />
 
 ## 8.Show employees with a commission percentage.
 <img width="1313" height="602" alt="image" src="https://github.com/user-attachments/assets/06b206e5-cfcf-4bb7-a0f5-1927a9cdbc5e" />
 <img width="579" height="296" alt="image" src="https://github.com/user-attachments/assets/648bda43-b981-44f1-8de8-2e5626fab3d3" />
 
-## 9.
+## 9.Get employees without a manager.
+<img width="1525" height="172" alt="image" src="https://github.com/user-attachments/assets/40e2cca1-0eac-428a-994b-226ccbadeb01" />
+
+## 10. Retrieve employee names and salaries, PF 10% of salary, HRA 12% of Salary and Total Salary = Salary +HRA-PF.
+<img width="1803" height="910" alt="image" src="https://github.com/user-attachments/assets/2652dfdb-2e21-4bae-b11d-7b0e617142a4" />
+
+
 
 
