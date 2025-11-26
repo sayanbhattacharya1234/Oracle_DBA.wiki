@@ -18,3 +18,14 @@
 
 ## 7.Display the first name and replace all occurrences of ‘a’ with ‘@’
 <img width="1344" height="824" alt="image" src="https://github.com/user-attachments/assets/f914e102-3961-4b03-83d0-37cf491da770" />
+
+## 8.Display the first name right-padded with * up to 15 characters
+<img width="1161" height="633" alt="image" src="https://github.com/user-attachments/assets/31f9b9db-31f5-4bfa-9bfe-46045271a1cc" />
+
+## 9.Display the first name left-padded with # up to 20 characters
+<img width="1395" height="723" alt="image" src="https://github.com/user-attachments/assets/a2b6c78b-dee5-4bbb-a1ec-ec2e2c638dbe" />
+
+## 10.12. Display the first name and last name concatenated as Full_Name
+<img width="1646" height="604" alt="image" src="https://github.com/user-attachments/assets/bdf32cd5-f37f-48ef-9a8e-b71364bc7bbe" />
+
+## 11.Display the employee name, salary, and the rounded salary to the nearest thousand
