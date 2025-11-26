@@ -17,7 +17,6 @@
 <img width="1374" height="891" alt="image" src="https://github.com/user-attachments/assets/4f81ceed-5f0c-473a-8073-dfce84c79aac" />
 
 ## 7.Display the first name and replace all occurrences of ‘a’ with ‘@’
-<img width="1344" height="824" alt="image" src="https://github.com/user-attachments/assets/f914e102-3961-4b03-83d0-37cf491da770" />
 
 ## 8.Display the first name right-padded with * up to 15 characters
 <img width="1161" height="633" alt="image" src="https://github.com/user-attachments/assets/31f9b9db-31f5-4bfa-9bfe-46045271a1cc" />
@@ -25,7 +24,41 @@
 ## 9.Display the first name left-padded with # up to 20 characters
 <img width="1395" height="723" alt="image" src="https://github.com/user-attachments/assets/a2b6c78b-dee5-4bbb-a1ec-ec2e2c638dbe" />
 
-## 10.12. Display the first name and last name concatenated as Full_Name
+## 10. Display the first name and last name concatenated as Full_Name
 <img width="1646" height="604" alt="image" src="https://github.com/user-attachments/assets/bdf32cd5-f37f-48ef-9a8e-b71364bc7bbe" />
 
 ## 11.Display the employee name, salary, and the rounded salary to the nearest thousand
+
+## 12.Display the employee name, salary, and the truncated salary to the nearest hundred
+
+## 13.Display the employee name and salary raised to power 2.
+
+## 14.Display the employee name and salary after adding 500 bonus
+<img width="1813" height="571" alt="image" src="https://github.com/user-attachments/assets/f963b2a2-74d2-43b8-b8c5-1325f458457b" />
+
+## 15.Display the employee name, commission_pct, and the total pay
+<img width="1854" height="929" alt="image" src="https://github.com/user-attachments/assets/28d97b79-8eea-44cd-b5c9-9141d9ec0ab9" />
+
+## 16.Display the employee name and their hire date in the format DD-MON-YYYY
+<img width="1909" height="616" alt="image" src="https://github.com/user-attachments/assets/3f82b8fe-62bc-4cb3-b2d2-50f619e1df57" />
+
+## 17.Display the employee name, hire_date, and next Monday after hire_date
+
+
+## 18.Display the employee name, hire_date, and last day of the hire month
+<img width="1797" height="510" alt="image" src="https://github.com/user-attachments/assets/68a58f3f-7b81-4d31-bcfa-97e836634859" />
+
+## 19.Display the employee name and the number of months worked till today
+
+## 20.Display the employee name and the hire year
+
+
+## 21.Display the employee name and hire_date + 30 days using date arithmetic.
+
+## 22.Display the employee name, hire_date, and add 6 months to hire_date using
+ADD_MONTHS.
+
+## 23.Display the employee name and the day name (e.g., Monday, Tuesday) of their
+hire_date                      
+
+
