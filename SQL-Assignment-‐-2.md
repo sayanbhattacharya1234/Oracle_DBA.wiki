@@ -30,8 +30,10 @@
 <img width="1646" height="604" alt="image" src="https://github.com/user-attachments/assets/bdf32cd5-f37f-48ef-9a8e-b71364bc7bbe" />
 
 ## 11.Display the employee name, salary, and the rounded salary to the nearest thousand
+<img width="1735" height="979" alt="image" src="https://github.com/user-attachments/assets/6a33c792-51d1-4b48-a54c-066c6c87fa00" />
 
 ## 12.Display the employee name, salary, and the truncated salary to the nearest hundred
+<img width="1709" height="536" alt="image" src="https://github.com/user-attachments/assets/5a2e4d73-a3e6-4cf3-9cf5-dd64cc56b24e" />
 
 ## 13.Display the employee name and salary raised to power 2.
 <img width="1801" height="866" alt="image" src="https://github.com/user-attachments/assets/742fac5c-0535-43d9-926d-3f1627d51405" />
@@ -58,11 +60,10 @@
 
 ## 21.Display the employee name and hire_date + 30 days using date arithmetic.
 
-## 22.Display the employee name, hire_date, and add 6 months to hire_date using
-ADD_MONTHS.
+## 22.Display the employee name, hire_date, and add 6 months to hire_date using ADD_MONTHS.
+<img width="1862" height="862" alt="image" src="https://github.com/user-attachments/assets/912beaae-e6ed-4237-b5b9-91f268f5523f" />
 
-## 23.Display the employee name and the day name (e.g., Monday, Tuesday) of their
-hire_date    
+## 23.Display the employee name and the day name (e.g., Monday, Tuesday) of their hire_date    
                   
 
 
