@@ -34,6 +34,7 @@
 ## 12.Display the employee name, salary, and the truncated salary to the nearest hundred
 
 ## 13.Display the employee name and salary raised to power 2.
+<img width="1801" height="866" alt="image" src="https://github.com/user-attachments/assets/742fac5c-0535-43d9-926d-3f1627d51405" />
 
 ## 14.Display the employee name and salary after adding 500 bonus
 <img width="1813" height="571" alt="image" src="https://github.com/user-attachments/assets/f963b2a2-74d2-43b8-b8c5-1325f458457b" />
@@ -53,7 +54,7 @@
 ## 19.Display the employee name and the number of months worked till today
 
 ## 20.Display the employee name and the hire year
-
+<img width="1787" height="855" alt="image" src="https://github.com/user-attachments/assets/007fbf60-11ca-411a-962a-13cf1cfd908c" />
 
 ## 21.Display the employee name and hire_date + 30 days using date arithmetic.
 
@@ -61,6 +62,7 @@
 ADD_MONTHS.
 
 ## 23.Display the employee name and the day name (e.g., Monday, Tuesday) of their
-hire_date                      
+hire_date    
+                  
 
 
