@@ -17,6 +17,8 @@
 <img width="1374" height="891" alt="image" src="https://github.com/user-attachments/assets/4f81ceed-5f0c-473a-8073-dfce84c79aac" />
 
 ## 7.Display the first name and replace all occurrences of ‘a’ with ‘@’
+<img width="1089" height="807" alt="image" src="https://github.com/user-attachments/assets/38ded942-62f9-4a95-b133-596e44a84f6b" />
+
 
 ## 8.Display the first name right-padded with * up to 15 characters
 <img width="1161" height="633" alt="image" src="https://github.com/user-attachments/assets/31f9b9db-31f5-4bfa-9bfe-46045271a1cc" />
