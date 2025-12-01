@@ -47,5 +47,12 @@
 ## 16.Display employees whose commission_pct is not null.
 <img width="1830" height="766" alt="image" src="https://github.com/user-attachments/assets/088f01be-71f7-4f1f-a766-6753161c9053" />
 
+## 17.Display employees who have job_id = 'SA_MAN' and salary greater then 10000.
+
+## 18.Display employees who have department_id is 60 or job_id is 'IT_PROG'.
+
+## 19. Display employees whose department_id is between 40 and 100.
+
+## 20.Display employees who do not have any commission_pct assigned.
 
 
