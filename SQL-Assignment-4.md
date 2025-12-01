@@ -48,10 +48,15 @@
 <img width="1830" height="766" alt="image" src="https://github.com/user-attachments/assets/088f01be-71f7-4f1f-a766-6753161c9053" />
 
 ## 17.Display employees who have job_id = 'SA_MAN' and salary greater then 10000.
+<img width="1846" height="349" alt="image" src="https://github.com/user-attachments/assets/fbe62897-dfe3-4d89-bfbc-47ab5803a07e" />
+
 
 ## 18.Display employees who have department_id is 60 or job_id is 'IT_PROG'.
+<img width="1737" height="316" alt="image" src="https://github.com/user-attachments/assets/addbc54a-c0f0-4864-87c7-3f65f0503d1d" />
+
 
 ## 19. Display employees whose department_id is between 40 and 100.
+
 
 ## 20.Display employees who do not have any commission_pct assigned.
 
