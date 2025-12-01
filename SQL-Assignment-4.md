@@ -56,8 +56,11 @@
 
 
 ## 19. Display employees whose department_id is between 40 and 100.
+<img width="1730" height="736" alt="image" src="https://github.com/user-attachments/assets/f58a0186-d8ce-40b3-a329-ba390e2e2473" />
 
 
 ## 20.Display employees who do not have any commission_pct assigned.
+<img width="1809" height="893" alt="image" src="https://github.com/user-attachments/assets/783d389c-f6fb-467e-b653-e72aaa8fde04" />
+<img width="641" height="574" alt="image" src="https://github.com/user-attachments/assets/d6076ee2-ce11-4408-a115-7bc702406959" />
 
 
