@@ -6,3 +6,10 @@
 <img width="1746" height="760" alt="image" src="https://github.com/user-attachments/assets/10c64dab-31a4-48f4-8afb-e25943888885" />
 ## 3.Display the number of employees working in each department.
 <img width="1790" height="534" alt="image" src="https://github.com/user-attachments/assets/ea868231-5c5a-4cab-993a-5290b543e0f1" />
+## 4.Show the total salary expense for each manager.
+<img width="1813" height="953" alt="image" src="https://github.com/user-attachments/assets/daa06f08-592e-409f-886a-6a6c080ac6dd" />
+
+## 5.List the average commission percentage of employees grouped by job_id.
+<img width="1838" height="261" alt="image" src="https://github.com/user-attachments/assets/26ce5cd0-ab04-4d46-a322-26bd116d638d" />
+
+
