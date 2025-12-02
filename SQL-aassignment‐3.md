@@ -11,11 +11,13 @@
 
 ## 5.List the average commission percentage of employees grouped by job_id.
 <img width="1838" height="261" alt="image" src="https://github.com/user-attachments/assets/26ce5cd0-ab04-4d46-a322-26bd116d638d" />
+
 ## 6.Display departments having more than 5 employees using HAVING.
 
 ## 7.Find the total number of employees hired in each year
 
 ## 8.Show the department name and the total salary of employees whose total salary is above 50,000.
+<img width="1751" height="175" alt="image" src="https://github.com/user-attachments/assets/79089415-83e8-4258-8bcd-d1aff6555d82" />
 
 ## 9. Find the average salary by job_id, but display only those jobs where the average salary is above 10,000.
 
