@@ -29,4 +29,22 @@
 <img width="1887" height="475" alt="image" src="https://github.com/user-attachments/assets/21d35d54-9d95-4523-97e8-296099ce5622" />
 
 ## 10. Display each manager’s ID and the count of employees reporting to them.
+<img width="1542" height="774" alt="image" src="https://github.com/user-attachments/assets/2cdd1d56-9f49-47fc-a283-3d8bd831b857" />
+
+## 11.List departments where the maximum salary exceeds 12,000.
+<img width="1712" height="350" alt="image" src="https://github.com/user-attachments/assets/59ad9c44-b817-4a84-80b0-b4545b1b82c2" />
+
+## 12.Display the job_id having an average salary less than 7,000.
+<img width="1798" height="419" alt="image" src="https://github.com/user-attachments/assets/60de84ba-83ee-4866-aedc-039d4b9e47d8" />
+
+## 13.Find departments having more than one distinct job_id.
+<img width="1830" height="431" alt="image" src="https://github.com/user-attachments/assets/9452cd86-7a9c-407a-ac21-47b8578430a2" />
+
+## 14.Show job titles where the total salary paid is more than 1,00,000.
+<img width="1723" height="223" alt="image" src="https://github.com/user-attachments/assets/bb170e44-da3a-4da8-80f9-5de254cd57fb" />
+
+## 15.Display locations having more than 2 departments
+
+
+
 
