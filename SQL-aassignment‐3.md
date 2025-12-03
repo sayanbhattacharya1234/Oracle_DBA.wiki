@@ -1,11 +1,14 @@
 ## 1.Display the average salary for each department.
 
 <img width="1813" height="520" alt="image" src="https://github.com/user-attachments/assets/02482019-3140-4ed2-bf67-ed6b18522050" />
+
 ## 2.Find the maximum and minimum salary in each job title.
 
 <img width="1746" height="760" alt="image" src="https://github.com/user-attachments/assets/10c64dab-31a4-48f4-8afb-e25943888885" />
+
 ## 3.Display the number of employees working in each department.
 <img width="1790" height="534" alt="image" src="https://github.com/user-attachments/assets/ea868231-5c5a-4cab-993a-5290b543e0f1" />
+
 ## 4.Show the total salary expense for each manager.
 <img width="1813" height="953" alt="image" src="https://github.com/user-attachments/assets/daa06f08-592e-409f-886a-6a6c080ac6dd" />
 
@@ -13,13 +16,17 @@
 <img width="1838" height="261" alt="image" src="https://github.com/user-attachments/assets/26ce5cd0-ab04-4d46-a322-26bd116d638d" />
 
 ## 6.Display departments having more than 5 employees using HAVING.
+<img width="1675" height="280" alt="image" src="https://github.com/user-attachments/assets/b1262f40-b33d-4a38-8d74-1cf71233bf49" />
 
 ## 7.Find the total number of employees hired in each year
+<img width="1724" height="424" alt="image" src="https://github.com/user-attachments/assets/1e90c64f-a799-4115-9dde-c9b80b2f7a43" />
+
 
 ## 8.Show the department name and the total salary of employees whose total salary is above 50,000.
-<img width="1751" height="175" alt="image" src="https://github.com/user-attachments/assets/79089415-83e8-4258-8bcd-d1aff6555d82" />
+<img width="1789" height="322" alt="image" src="https://github.com/user-attachments/assets/ad3400f4-1d81-4b02-b6f9-a24d46fc4b1c" />
 
 ## 9. Find the average salary by job_id, but display only those jobs where the average salary is above 10,000.
+<img width="1887" height="475" alt="image" src="https://github.com/user-attachments/assets/21d35d54-9d95-4523-97e8-296099ce5622" />
 
-## 10. 10. Display each manager’s ID and the count of employees reporting to them.
+## 10. Display each manager’s ID and the count of employees reporting to them.
 
