@@ -44,12 +44,22 @@
 <img width="1723" height="223" alt="image" src="https://github.com/user-attachments/assets/bb170e44-da3a-4da8-80f9-5de254cd57fb" />
 
 ## 15.Display locations having more than 2 departments
+<img width="1783" height="220" alt="image" src="https://github.com/user-attachments/assets/1adbbecf-f9ec-4732-8059-e8376288426d" />
 
 ## 16.Display the details of employees who earn more than the average salary of their department.
 <img width="1730" height="934" alt="image" src="https://github.com/user-attachments/assets/33f68536-5a08-4511-ae6b-18388c3c674e" />
 
 ## 17.Find employees whose salary is greater than the average salary of all employees.
 <img width="1770" height="854" alt="image" src="https://github.com/user-attachments/assets/9eea1b74-8053-4f9f-9b06-be72c7c3fdca" />
+
+## 18.Display the department name and average salary of those departments where the average salary is greater than the company-wide average.
+<img width="1783" height="498" alt="image" src="https://github.com/user-attachments/assets/c513ebe1-b00a-4d71-84d5-ca03f57cc519" />
+
+## 19.List the employees who have the highest salary in their respective departments.
+<img width="1775" height="584" alt="image" src="https://github.com/user-attachments/assets/bed745d2-3c35-465f-810f-47f0e035a080" />
+
+## 20.Display the employees whose salary is less than the minimum salary of department 90.
+<img width="1847" height="891" alt="image" src="https://github.com/user-attachments/assets/9783cea7-de3d-406b-9d1f-2b4fc8ea03eb" />
 
 
 
