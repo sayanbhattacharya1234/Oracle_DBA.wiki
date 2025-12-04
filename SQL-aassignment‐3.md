@@ -45,6 +45,13 @@
 
 ## 15.Display locations having more than 2 departments
 
+## 16.Display the details of employees who earn more than the average salary of their department.
+<img width="1730" height="934" alt="image" src="https://github.com/user-attachments/assets/33f68536-5a08-4511-ae6b-18388c3c674e" />
+
+## 17.Find employees whose salary is greater than the average salary of all employees.
+<img width="1770" height="854" alt="image" src="https://github.com/user-attachments/assets/9eea1b74-8053-4f9f-9b06-be72c7c3fdca" />
+
+
 
 
 
