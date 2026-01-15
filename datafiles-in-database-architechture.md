@@ -13,4 +13,9 @@
 
 <img width="1076" height="654" alt="image" src="https://github.com/user-attachments/assets/34d2e61c-9a8d-415e-ab64-0a9494b2f8f9" />
 
+<img width="1065" height="700" alt="image" src="https://github.com/user-attachments/assets/201fbb68-3431-490b-a175-16f557be06d3" />
+
+
 ## Startup process
+
+<img width="1134" height="492" alt="image" src="https://github.com/user-attachments/assets/0f8de76f-e28f-4561-b7a4-31a4c04e9e4e" />
