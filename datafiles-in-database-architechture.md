@@ -6,3 +6,9 @@
 <img width="1005" height="728" alt="image" src="https://github.com/user-attachments/assets/7a111fc9-bad3-4040-9155-9d99f2e983ef" />
 
 <img width="1068" height="738" alt="image" src="https://github.com/user-attachments/assets/2d3351e5-5e32-4b41-8e0e-3b496a1cc70f" />
+
+## If Db is closed also we create spfile from pfile
+
+<img width="1076" height="654" alt="image" src="https://github.com/user-attachments/assets/34d2e61c-9a8d-415e-ab64-0a9494b2f8f9" />
+
+## Startup process
