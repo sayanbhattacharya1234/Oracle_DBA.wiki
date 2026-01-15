@@ -1,8 +1,8 @@
-# Location of the datafiles in database architechture
+# 1. Location of the datafiles in database architechture
 <img width="1030" height="590" alt="image" src="https://github.com/user-attachments/assets/3dbe1447-d509-4923-b469-acc7515f260f" />
-## Location of the parameter files
+## 2. Location of the parameter files
 <img width="1055" height="328" alt="image" src="https://github.com/user-attachments/assets/260af059-6acf-4c4e-8023-f28acf1de67c" />
-## create pfile into spfile and view it
+## 3. create pfile into spfile and view it
 <img width="1005" height="728" alt="image" src="https://github.com/user-attachments/assets/7a111fc9-bad3-4040-9155-9d99f2e983ef" />
 
 <img width="1068" height="738" alt="image" src="https://github.com/user-attachments/assets/2d3351e5-5e32-4b41-8e0e-3b496a1cc70f" />
