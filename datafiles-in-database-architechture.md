@@ -19,3 +19,12 @@
 ## Startup process
 
 <img width="1134" height="492" alt="image" src="https://github.com/user-attachments/assets/0f8de76f-e28f-4561-b7a4-31a4c04e9e4e" />
+
+<img width="1141" height="626" alt="image" src="https://github.com/user-attachments/assets/0b92b3f4-747d-41e6-9104-28e76257145f" />
+
+<img width="1116" height="706" alt="image" src="https://github.com/user-attachments/assets/87a07a7a-9250-4f23-94d5-f638a1e5faf0" />
+
+<img width="1128" height="629" alt="image" src="https://github.com/user-attachments/assets/a5cdd20a-6de7-4d15-b604-78cd4da36136" />
+
+<img width="1122" height="376" alt="image" src="https://github.com/user-attachments/assets/8bd5f025-4023-4ea3-bf25-a673ae49429e" />
+
